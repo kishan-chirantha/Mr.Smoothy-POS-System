@@ -139,7 +139,6 @@ public class OrdersManagement extends javax.swing.JPanel {
         jLabel5.setText(" •  Select an order to change the status of the order");
 
         jButton12.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
-        jButton12.setForeground(new java.awt.Color(102, 102, 102));
         jButton12.setText("Print");
         jButton12.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(102, 102, 102), 2, true));
         jButton12.addActionListener(new java.awt.event.ActionListener() {
